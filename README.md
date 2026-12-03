@@ -14,6 +14,7 @@
 ## 📚 Índice
 - [Links Úteis](#-links-úteis)
 - [Sobre o Projeto](#-sobre-o-projeto)
+- [Capturas de Tela](#-capturas-de-tela)
 - [Funcionalidades Principais](#-funcionalidades-principais)
 - [Tecnologias Utilizadas](#-tecnologias-utilizadas)
 - [Dependências](#-dependências)
@@ -36,6 +37,22 @@
 
 ## 📝 Sobre o Projeto
 Site de portfólio para apresentar minha trajetória, habilidades, projetos e formas de contato de maneira moderna e acessível. Foi construído como atividade da disciplina DIAW, seguindo os requisitos do Product Owner: navegação por menu, quatro seções, design responsivo, hospedagem gratuita na nuvem e documentação completa.
+
+---
+
+## 📸 Capturas de Tela
+
+### Sobre
+![Página Sobre](docs/imagens/sobre.png)
+
+### Projetos
+![Página Projetos](docs/imagens/projetos.png)
+
+### Experiências
+![Página Experiências](docs/imagens/experiencias.png)
+
+### Contato
+![Página Contato](docs/imagens/contato.png)
 
 ---
 
@@ -154,6 +171,7 @@ Endereço: <https://larissafineli.github.io/portif-lio/>
 portif-lio/
 ├── .github/workflows/deploy.yml   # Build e deploy no GitHub Pages
 ├── docs/wireframes/               # Wireframes das 4 páginas (SVG, importados no Figma)
+├── docs/imagens/                  # Capturas de tela usadas neste README
 ├── public/
 │   └── assets/
 │       ├── 3d/                    # Ícones 3D (CC0)

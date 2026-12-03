@@ -7,11 +7,13 @@
       "inicio": "2026",
       "pt": {
         "cargo": "Engenharia de Software",
-        "periodo": "Em andamento"
+        "periodo": "Em andamento",
+        "descricao": "Graduação em andamento, com disciplinas de programação e desenvolvimento web."
       },
       "en": {
         "cargo": "Software Engineering",
-        "periodo": "In progress"
+        "periodo": "In progress",
+        "descricao": "Undergraduate degree in progress, with programming and web development courses."
       },
       "local": "Belo Horizonte, MG"
     },
@@ -58,12 +60,14 @@
       "inicio": "2026",
       "pt": {
         "cargo": "Projetos acadêmicos",
-        "periodo": "2026"
+        "periodo": "2026",
+        "descricao": "Desenvolvimento de aplicações web nas disciplinas, como Receitas de Minas e Votação A Fazenda."
       },
       "en": {
         "cargo": "Coursework projects",
         "periodo": "2026",
-        "instituicao": "University coursework"
+        "instituicao": "University coursework",
+        "descricao": "Built web applications in university courses, such as Receitas de Minas and Votação A Fazenda."
       }
     }
   ]
